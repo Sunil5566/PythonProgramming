@@ -3,9 +3,17 @@ def is_palindrome(text):
     right = len(text) - 1
 
     while left < right:
+
         if text[left] != text[right]:
-            print("Not")
-        left +=1
-        right -=1
-    print("Palindrome")
+            return False
+
+        left += 1
+        right -= 1
+
+    return True
+
+
 print(is_palindrome("madam"))    
+print(is_palindrome("hello"))    
+print(is_palindrome("racecar"))  
+print(is_palindrome("level"))    
