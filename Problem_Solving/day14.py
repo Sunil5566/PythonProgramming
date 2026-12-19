@@ -15,7 +15,9 @@ def containsDuplicate(nums):
             return True
     return False      
 
-print(containsDuplicate([1,2,3,4])) #False         
+print(containsDuplicate([1,2,3,4])) #False       
+
+
     
     
     
